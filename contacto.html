@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contáctame - Jhon Sacon. Envíame un mensaje para consultas, proyectos o colaboraciones" />
+    <meta name="keywords" content="contacto, Jhon Sacon, mensaje, formulario, email" />
+    <meta name="author" content="Jhon Cristhian Sacon Moreira" />
+    <title>Contacto - Jhon Sacon | Portafolio</title>
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/media.css" />
+
+  </head>
+
+  <body>
+    <!-- HEADER / NAVEGACIÓN -->
+    <header id="header" class="header header-sticky">
+      <div class="container container-lg">
+        <div class="header-nav">
+          <a href="index.html" class="logo" data-aos="fade-down" data-aos-duration="1000">
+            Jhon Cristhian Sacon Moreira
+          </a>
+          <nav id="nav" class="nav">
+            <ul class="nav-list" data-aos="fade-down" data-aos-duration="1000">
+              <li class="nav-item">
+                <a href="index.html" class="nav-link">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a href="acerca.html" class="nav-link">Acerca de mí</a>
+              </li>
+              <li class="nav-item">
+                <a href="pasatiempos.html" class="nav-link">Pasatiempos</a>
+              </li>
+              <li class="nav-item">
+                <a href="contacto.html" class="nav-link">Contacto</a>
+              </li>
+            </ul>
+            <button id="nav-btn" class="nav-btn" aria-label="Menú de navegación">
+              <img id="nav-btn-img" src="img/icons/open.svg" alt="Abrir menú" />
+            </button>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- SECCIÓN CONTACTO -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="contact-title">
+          <h1 class="title">Contáctame</h1>
+        </div>
+        
+        <div class="contact-content">
+          <p>
+            ¿Quieres poder hablar conmigo?
+            <br />
+            ¡Te invito a que me escribas un mensaje en esta sección!
+          </p>
+        </div>
+
+        <!-- FORMULARIO DE CONTACTO -->
+        <form class="contactForm" data-aos="zoom-in" data-aos-duration="1000" novalidate>
+          
+          <div class="input-box">
+            <label for="nombre" class="sr-only">Nombre completo</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Ingresa tus nombres"
+              required
+              minlength="3"
+              maxlength="100"
+              autocomplete="name"
+              aria-required="true"
+              aria-describedby="nombre-error"
+            />
+            
+            <label for="email" class="sr-only">Correo electrónico</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Dirección de correo"
+              required
+              maxlength="100"
+              autocomplete="email"
+              aria-required="true"
+              aria-describedby="email-error"
+            />
+          </div>
+
+          <label for="mensaje" class="sr-only">Mensaje</label>
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            cols="30"
+            rows="10"
+            placeholder="Tu mensaje aquí..."
+            required
+            minlength="10"
+            maxlength="1000"
+            aria-required="true"
+            aria-describedby="mensaje-error"
+          ></textarea>
+          
+          <div
+            class="contact-button"
+            data-aos="fade-zoom-in"
+            data-aos-easing="ease-in-out"
+            data-aos-delay="500"
+            data-aos-duration="1000"
+          >
+            <button type="submit" class="btn btn-red">
+              Enviar mensaje
+            </button>
+          </div>
+        </form>
+
+        <!-- MENSAJE DE RESPUESTA -->
+        <div class="response" role="alert" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-row">
+          <div class="social-links-row footer-social">
+            <a href="https://github.com/jcsacon" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <img src="img/social_icons/github.svg" alt="Perfil de GitHub" />
+            </a>
+            <a href="https://www.linkedin.com/in/jhon-cristhian-sacon-moreira-812572167/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <img src="img/social_icons/linkedin.svg" alt="Perfil de LinkedIn" />
+            </a>
+          </div>
+
+          <div class="footer-copyright">
+            <p>&copy; Copyright Jhon Sacon 2025 - Desarrollo Web - 5to Semestre</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- BOTÓN IR ARRIBA -->
+    <div id="goToTop" class="goToTop">
+      <a href="#top" aria-label="Volver arriba">
+        <img src="img/icons/arrow_up.svg" alt="Flecha hacia arriba" />
+      </a>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script src="js/main.js"></script>
+    <script src="js/form.js"></script>
+  </body>
+</html>
